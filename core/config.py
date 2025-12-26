@@ -11,7 +11,6 @@ class Settings(BaseSettings):
     POSTGRES_PORT: int = 5432
     
     # API
-    API_KEY: str
     API_BASE_URL: str = "https://api.example.com"
     
     # Application
